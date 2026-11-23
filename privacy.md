@@ -1,7 +1,7 @@
 # Privacy Policy for PipCue
 
 **Effective date:** November 5, 2026  
-**Last updated:** November 5, 2026
+**Last updated:** November 23, 2026
 
 PipCue ("PipCue", "we", "us", or "our") is a local-first Android application designed to help professionals keep track of conversations that may need a reply.
 
@@ -94,79 +94,63 @@ We do not use message content to build advertising profiles.
 
 ## 6. Information Sent Off Your Device
 
-PipCue does not transmit your notification content, message bodies, sender names, or conversation names to developer-controlled servers.
+PipCue processes captured notification content locally on your Android device. PipCue does not upload notification text, message bodies, sender names, or conversation labels to developer-controlled servers. The application does not provide this conversation content to advertising or analytics services or to the Google Play Billing integration.
 
-PipCue also does not send this conversation content to advertising services, analytics services, or billing providers.
+Certain functions rely on Google Play services and may involve technical information leaving your device.
 
-Some functionality necessarily involves third-party platform services.
+### Google Play Billing and subscription information
 
-### Google Play Billing
+PipCue uses Google Play Billing to display PipCue Pro subscription offers, manage purchases, check subscription status, acknowledge purchases, and restore access to eligible paid features. The app may receive product identifiers, purchase tokens, purchase and subscription states, and related entitlement information from Google Play. PipCue stores a limited, last-confirmed entitlement timestamp locally to support temporary offline entitlement checks; it does not operate its own purchase-verification server.
 
-PipCue uses Google Play Billing for PipCue Pro subscriptions.
+Google Play handles payment processing and may process purchase details, transaction information, Google Play account information, and regional pricing information. PipCue does not receive full payment-card details. Google's handling of information is also described in [Google's Privacy Policy](https://policies.google.com/privacy).
 
-Google Play may process information relating to:
+### Billing SDK diagnostics
 
-- purchases;
-- subscription status;
-- payment processing;
-- transaction history;
-- country or regional pricing;
-- Google Play account information.
+The Google Play Billing Library and related Google transport components can generate and transmit technical diagnostic events to Google. Depending on SDK operation, these events may include billing-operation information and technical context such as the app version, Android version, device manufacturer and model, operating-system build information, locale and country settings, network characteristics, and event timestamps. Billing diagnostics may be generated when the app connects to or checks Google Play Billing, including before a user purchases a subscription.
 
-PipCue may receive information from Google Play necessary to determine whether Pro features should be available, such as purchase or entitlement status.
+These technical diagnostics are distinct from the content of your conversations. PipCue does not intentionally supply notification text, sender names, message previews, Gmail subjects, or conversation records to the Billing SDK.
 
-PipCue does not receive your full payment-card details.
-
-Google processes payment and Google Play account information according to Google's own privacy policies.
+The exact data fields and handling of Google SDK diagnostics may depend on the version and operation of Google's services. We review these practices as part of our Google Play data disclosures.
 
 ## 7. Support Communications
 
-If you contact us for support, we may receive the information you voluntarily provide, such as:
+If you contact us for support, privacy requests, or other inquiries using the published contact details, we may receive the information you voluntarily provide, such as your email address, message contents, and any screenshots or diagnostic information you choose to attach. Your email service and our email provider may also process the correspondence to deliver it.
 
-- your email address;
-- the contents of your support message;
-- screenshots or diagnostic information you choose to send.
+Please avoid sending confidential conversation content unless it is necessary for your request.
 
-Do not send private conversation content unless it is necessary for your support request.
-
-Support communications may be retained for as long as reasonably necessary to respond to the request, maintain support records, prevent abuse, or comply with legal obligations.
+Support communications are retained while needed to handle a request and, where appropriate, for related follow-up, disputes, preventing abuse, or compliance with legal obligations. The applicable period depends on the nature of the request and any legal requirements. You may request deletion of support information using the privacy contact listed below, subject to applicable legal exceptions.
 
 ## 8. Data Sharing
 
-We do not sell your personal data.
+PipCue does not sell personal data or share captured notification or conversation content with advertisers, advertising networks, or data brokers.
 
-We do not sell or share notification content with advertisers or data brokers.
+The Google Play Billing integration communicates with Google to support purchases, subscriptions, entitlement checks, and technical diagnostics as described in Section 6. This does not involve sending captured conversation content to Google Play Billing.
 
-We may disclose information only where reasonably necessary:
+Information you voluntarily send for support may be handled by email-service providers used to receive and manage that correspondence.
 
-- to comply with applicable law or a valid legal process;
-- to protect the rights, safety, or security of users, PipCue, or others;
-- in connection with legal claims or regulatory obligations;
-- to service providers strictly where necessary to operate services that do not involve uploading PipCue conversation content, such as Google Play's billing infrastructure.
+Information may also be disclosed where required by applicable law, valid legal process, or for the establishment, exercise, or defense of legal claims.
 
-If PipCue's data practices materially change, this Privacy Policy and the applicable Google Play Data Safety disclosures will be updated before the relevant functionality is introduced.
+If PipCue's data practices materially change, we will update this policy and the applicable Google Play Data safety disclosures as required.
 
 ## 9. Data Retention and Deletion
 
-Conversation information remains locally on your device while PipCue needs it to provide the functionality you requested.
+Pending and snoozed conversations, including available message previews and labels, remain stored locally while needed for the follow-up functionality, unless you complete, ignore, or otherwise remove them. PipCue does not apply a universal automatic expiration date to all pending conversations.
 
-When you mark a conversation as **Done**, PipCue removes the stored conversation after updating applicable local aggregate statistics.
+When you mark a conversation as **Done**, PipCue deletes the corresponding active conversation record from its local database and updates applicable aggregate statistics. This is a logical database deletion; it is not a guarantee of immediate forensic erasure from all device storage.
 
-When you **Ignore** a conversation, PipCue removes the current conversation and may retain a local ignore rule so similar notifications can continue to be ignored.
+When you **Ignore** a conversation, PipCue deletes the current conversation record but keeps a local ignore rule so similar notifications can be skipped in the future. An ignore rule can include the source application, a conversation key, a display name, and its creation time. Removing an ignore rule does not restore the conversation that was previously ignored.
 
-Snoozed conversations remain locally stored until they become active again, are completed, ignored, or otherwise removed.
+When you **Snooze** a conversation, PipCue retains the conversation data locally so it can become active again when the snooze period ends.
 
-Application preferences and local statistics may remain until you clear PipCue's application data or uninstall the application.
+To help avoid duplicate processing, PipCue also keeps local technical event fingerprints, source identifiers, and timestamps. This replay history is limited to a maximum of 10,000 entries. Events older than approximately 30 days are eligible for cleanup when new events are processed; this is not a guaranteed automatic daily deletion.
 
-Because PipCue does not maintain a cloud account containing your conversation history, we generally cannot remotely access or delete conversation data stored only on your device.
+Local preferences, reminder settings, aggregate usage statistics, and a limited last-confirmed PipCue Pro entitlement timestamp may remain until you clear application data or uninstall PipCue. Google SDK components can also maintain their own technical diagnostic records, which are distinct from PipCue's local conversation database.
 
-You can remove PipCue's locally stored data by:
+PipCue does not maintain a cloud account containing your conversation history and generally cannot access or remotely delete local conversation data on your device.
 
-1. using available deletion or completion controls within PipCue;
-2. clearing PipCue's storage through Android system settings; or
-3. uninstalling PipCue.
+You can remove locally stored information by using the available Done and Ignore controls, managing ignored conversations in the app, clearing PipCue's application storage through Android settings, or uninstalling PipCue. Clearing storage or uninstalling generally removes PipCue's app-local data, subject to Android platform behavior and any applicable device-backup or transfer mechanisms.
 
-Information associated with Google Play purchases is controlled separately by Google and may be retained according to Google's policies and applicable law.
+Information associated with Google Play purchases and Google SDK diagnostics may be retained separately by Google under its applicable policies and legal obligations.
 
 ## 10. Security
 
@@ -204,32 +188,29 @@ PipCue is not designed or directed toward children.
 
 We do not knowingly operate PipCue for the purpose of collecting personal information from children.
 
-## 13. EEA and UK Privacy Rights
+## 13. EEA and UK Privacy Rights and Legal Bases
 
-If applicable law gives you privacy rights, you may have rights such as:
+Where the EU GDPR or UK GDPR applies, the legal basis for handling personal data depends on the specific processing activity. In particular, providing app features and managing the access requested by a user may be necessary for performance of our agreement with that user; handling support inquiries may be necessary to respond to a request or pursue legitimate interests in providing support; and certain records may be processed to comply with legal obligations or to protect against misuse and legal claims. Where a legitimate-interest basis applies, we consider the interests and rights of the individuals concerned. Google may act under its own privacy notices and legal bases for some Google Play processing.
 
-- access to personal data we hold about you;
-- correction of inaccurate information;
-- deletion of information;
-- restriction of certain processing;
-- objection to certain processing;
-- data portability where applicable;
-- withdrawal of consent where processing is based on consent;
-- the right to complain to a competent data-protection authority.
+Depending on applicable law and the processing involved, you may have rights to:
 
-Most PipCue conversation information is stored only on your device and is not accessible to us. These rights therefore generally apply to information that we actually hold, such as information you send to us in a support request.
+- access personal data held about you;
+- correct inaccurate personal data;
+- request deletion or restriction of processing;
+- object to processing where the law provides that right;
+- receive personal data in a portable format, where applicable;
+- withdraw consent where consent is the legal basis for processing; and
+- lodge a complaint with the relevant data-protection supervisory authority.
 
-You may contact us at **mateisof2000@gmail.com** regarding privacy requests.
-
-If you are located in the European Economic Area, you may also lodge a complaint with your local supervisory authority.
+Most conversation information handled by PipCue remains on your device and is not available to us. For those records, you can use the local controls and Android settings described in Section 9. For personal data that we do hold, such as correspondence you send us, you may contact the privacy address in Section 16 to exercise applicable rights.
 
 ## 14. International Processing
 
-Information you voluntarily send to us, such as support communications, may be processed using service providers located outside your country.
+Google Play services and providers used to handle support communications may process relevant subscription, diagnostic, or correspondence information in countries other than your country of residence, including countries outside the European Economic Area or the United Kingdom.
 
-Where required by applicable law, appropriate safeguards will be used for international transfers of personal data.
+Where international transfers fall under our responsibility and applicable law requires safeguards, we will use the safeguards required by that law. Processing carried out independently by Google is also subject to Google's applicable privacy information and arrangements.
 
-PipCue conversation content processed locally by the app is not transferred internationally by PipCue because it is not uploaded to PipCue-controlled servers.
+PipCue does not upload captured conversation content to developer-controlled servers as part of these operations.
 
 ## 15. Changes to This Privacy Policy
 
