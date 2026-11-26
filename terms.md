@@ -1,7 +1,7 @@
 # PipCue Terms of Service
 
 **Effective date:** November 5, 2026  
-**Last updated:** November 5, 2026
+**Last updated:** November 26, 2026
 
 These Terms of Service ("Terms") govern your use of the PipCue Android application ("PipCue", the "App", or the "Service").
 
@@ -95,16 +95,13 @@ The exact features included with PipCue Pro are displayed in the App before purc
 
 ## 8. Subscription Prices
 
-PipCue currently intends to offer the following standard subscription options:
+PipCue Pro may be offered through monthly and annual subscription plans.
 
-- **Monthly:** USD 4.99 per month
-- **Annual:** USD 39.99 per year
+Subscription prices may vary depending on your country, currency, applicable taxes, and available Google Play offers or promotions.
 
-Prices may vary by country, currency, taxes, Google Play regional pricing, or applicable promotions.
+The price, billing period, and applicable subscription terms displayed by Google Play before you confirm your purchase are the terms applicable to that transaction.
 
-The price and billing period displayed by Google Play immediately before purchase are the controlling price and billing terms for that transaction.
-
-We may change subscription pricing in the future. Any price change will be handled in accordance with Google Play requirements and applicable law.
+We may change subscription pricing in accordance with Google Play requirements and applicable law.
 
 ## 9. Billing and Automatic Renewal
 
