@@ -1,7 +1,7 @@
 # Privacy Policy for PipCue
 
 **Effective date:** November 5, 2026  
-**Last updated:** November 23, 2026
+**Last updated:** November 26, 2026
 
 PipCue ("PipCue", "we", "us", or "our") is a local-first Android application designed to help professionals keep track of conversations that may need a reply.
 
@@ -100,7 +100,7 @@ Certain functions rely on Google Play services and may involve technical informa
 
 ### Google Play Billing and subscription information
 
-PipCue uses Google Play Billing to display PipCue Pro subscription offers, manage purchases, check subscription status, acknowledge purchases, and restore access to eligible paid features. The app may receive product identifiers, purchase tokens, purchase and subscription states, and related entitlement information from Google Play. PipCue stores a limited, last-confirmed entitlement timestamp locally to support temporary offline entitlement checks; it does not operate its own purchase-verification server.
+PipCue uses Google Play Billing to display PipCue Pro subscription offers, manage purchases, check subscription status, acknowledge purchases, and restore access to eligible paid features. The app may receive product identifiers, purchase tokens, purchase and subscription states, and related entitlement information from Google Play. PipCue stores limited entitlement-validation information locally to support temporary offline entitlement checks. Depending on the app version, this may include a last-confirmed timestamp or elapsed-time and device-boot information. PipCue does not operate its own purchase-verification server and does not maintain a local archive of payment-card details or purchase tokens.
 
 Google Play handles payment processing and may process purchase details, transaction information, Google Play account information, and regional pricing information. PipCue does not receive full payment-card details. Google's handling of information is also described in [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -109,6 +109,8 @@ Google Play handles payment processing and may process purchase details, transac
 The Google Play Billing Library and related Google transport components can generate and transmit technical diagnostic events to Google. Depending on SDK operation, these events may include billing-operation information and technical context such as the app version, Android version, device manufacturer and model, operating-system build information, locale and country settings, network characteristics, and event timestamps. Billing diagnostics may be generated when the app connects to or checks Google Play Billing, including before a user purchases a subscription.
 
 These technical diagnostics are distinct from the content of your conversations. PipCue does not intentionally supply notification text, sender names, message previews, Gmail subjects, or conversation records to the Billing SDK.
+
+Billing diagnostic events may also include randomly generated identifiers used to correlate operations within a Billing client session or purchase flow, as well as technical events describing the initiation and outcome of the Google Play purchase interface. These identifiers are not conversation identifiers supplied by PipCue, and these events do not constitute general tracking by PipCue of messages, conversations, or navigation throughout the app.
 
 The exact data fields and handling of Google SDK diagnostics may depend on the version and operation of Google's services. We review these practices as part of our Google Play data disclosures.
 
@@ -144,7 +146,7 @@ When you **Snooze** a conversation, PipCue retains the conversation data locally
 
 To help avoid duplicate processing, PipCue also keeps local technical event fingerprints, source identifiers, and timestamps. This replay history is limited to a maximum of 10,000 entries. Events older than approximately 30 days are eligible for cleanup when new events are processed; this is not a guaranteed automatic daily deletion.
 
-Local preferences, reminder settings, aggregate usage statistics, and a limited last-confirmed PipCue Pro entitlement timestamp may remain until you clear application data or uninstall PipCue. Google SDK components can also maintain their own technical diagnostic records, which are distinct from PipCue's local conversation database.
+Local preferences, reminder settings, aggregate usage statistics, and limited local PipCue Pro entitlement-validation information may remain until you clear application data or uninstall PipCue. Google SDK components can also maintain their own technical diagnostic records, which are distinct from PipCue's local conversation database.
 
 PipCue does not maintain a cloud account containing your conversation history and generally cannot access or remotely delete local conversation data on your device.
 
